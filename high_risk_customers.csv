@@ -1,0 +1,659 @@
+customer_id,age,nationality,emirate,account_type,segment,balance_aed,salary_aed,num_products,tenure_months,complaints,churn_probability
+UAE-07724,30,Pakistani,Other UAE,Savings,Bronze,7992.0,7979,1,1,2,1.0
+UAE-03685,48,Pakistani,Dubai,Savings,Silver,75357.0,18190,1,4,2,0.995
+UAE-03949,38,Indian,Dubai,Savings,Silver,106657.0,17702,1,4,2,0.995
+UAE-04715,61,Bangladeshi,Dubai,Salary,Bronze,34958.0,8170,1,8,2,0.995
+UAE-05950,30,Indian,Ajman,Current,Bronze,17419.0,7782,1,8,3,0.995
+UAE-00003,36,Filipino,Sharjah,Savings,Silver,90019.0,11887,2,10,2,0.99
+UAE-04142,48,Bangladeshi,Dubai,Salary,Silver,52102.0,11634,2,9,2,0.99
+UAE-02838,25,American,Dubai,Current,Silver,62292.0,17822,2,1,2,0.985
+UAE-08532,41,British,Dubai,Premium,Silver,75260.0,18432,1,113,3,0.985
+UAE-04335,60,Indian,Dubai,Savings,Bronze,9870.0,5194,1,4,0,0.985
+UAE-02898,49,Pakistani,Dubai,Current,Silver,37591.0,7660,3,9,3,0.985
+UAE-06359,22,British,Abu Dhabi,Current,Silver,40445.0,8225,4,4,2,0.985
+UAE-05900,58,Egyptian,Sharjah,Salary,Bronze,32408.0,8382,1,10,1,0.985
+UAE-03311,32,Indian,Sharjah,Salary,Bronze,4524.0,8193,1,5,2,0.985
+UAE-03269,39,Indian,Dubai,Premium,Bronze,59653.0,8328,1,28,2,0.98
+UAE-07094,38,British,Abu Dhabi,Business,Bronze,26745.0,8204,1,2,3,0.98
+UAE-01080,59,British,Abu Dhabi,Salary,Silver,60135.0,17954,2,5,2,0.98
+UAE-09667,34,Indian,Dubai,Savings,Bronze,3544.0,3059,1,4,0,0.98
+UAE-05469,54,Indian,Sharjah,Savings,Bronze,9459.0,7902,1,4,3,0.98
+UAE-00480,50,Indian,Abu Dhabi,Salary,Bronze,34123.0,4780,1,2,0,0.98
+UAE-06782,25,Emirati,Dubai,Business,Silver,79413.0,11836,2,3,2,0.98
+UAE-09038,50,Indian,Abu Dhabi,Salary,Bronze,13295.0,8155,1,7,0,0.98
+UAE-07708,51,Emirati,Other UAE,Premium,Silver,126757.0,17851,2,10,3,0.98
+UAE-09821,48,Indian,Dubai,Savings,Silver,82846.0,11528,3,8,3,0.98
+UAE-00473,52,Filipino,Abu Dhabi,Salary,Silver,123637.0,17714,1,8,2,0.975
+UAE-02795,57,Egyptian,Abu Dhabi,Savings,Silver,78345.0,11545,2,1,3,0.975
+UAE-08440,57,Emirati,Dubai,Current,Bronze,15331.0,7674,1,9,0,0.975
+UAE-06735,60,Emirati,Ajman,Savings,Bronze,19906.0,18178,1,3,2,0.975
+UAE-01355,38,Pakistani,Dubai,Savings,Silver,48117.0,24668,2,7,3,0.975
+UAE-08437,46,Emirati,Sharjah,Savings,Bronze,14356.0,4996,1,9,2,0.975
+UAE-02342,26,American,Dubai,Salary,Silver,45953.0,11522,5,2,2,0.975
+UAE-00927,51,Sri Lankan,Sharjah,Savings,Silver,20142.0,7772,4,3,3,0.975
+UAE-07609,64,Pakistani,Dubai,Current,Bronze,10266.0,2748,3,3,2,0.975
+UAE-08896,44,Emirati,Dubai,Premium,Silver,57324.0,17878,4,4,2,0.975
+UAE-00788,47,Indian,Sharjah,Salary,Bronze,60031.0,8469,1,21,2,0.975
+UAE-03831,47,Indian,Dubai,Savings,Silver,24496.0,17863,4,5,2,0.975
+UAE-08993,39,Indian,Abu Dhabi,Business,Silver,41807.0,5476,3,8,3,0.975
+UAE-09242,29,Pakistani,Dubai,Current,Silver,25263.0,4663,4,1,3,0.975
+UAE-00143,57,Indian,Abu Dhabi,Savings,Bronze,27007.0,5262,1,8,0,0.975
+UAE-09083,37,Emirati,Ajman,Savings,Silver,117886.0,18185,1,8,2,0.975
+UAE-00197,53,Indian,Dubai,Savings,Bronze,33834.0,8372,2,9,2,0.975
+UAE-04002,37,Pakistani,Abu Dhabi,Salary,Silver,107799.0,24895,1,3,3,0.975
+UAE-07317,37,Filipino,Abu Dhabi,Salary,Bronze,53390.0,8267,1,73,2,0.97
+UAE-06128,44,Filipino,Sharjah,Premium,Silver,53612.0,8331,3,3,2,0.97
+UAE-08213,56,Pakistani,Ajman,Savings,Silver,11915.0,7872,3,3,3,0.97
+UAE-05688,53,Sri Lankan,Other UAE,Savings,Silver,186816.0,24555,2,3,2,0.97
+UAE-05772,60,Indian,Abu Dhabi,Savings,Bronze,64334.0,11918,1,6,0,0.97
+UAE-03861,45,Emirati,Sharjah,Savings,Bronze,21432.0,3326,1,8,0,0.97
+UAE-07786,60,Sri Lankan,Ajman,Premium,Silver,72276.0,12278,2,3,2,0.97
+UAE-03346,62,Emirati,Dubai,Salary,Silver,77291.0,12053,5,4,2,0.97
+UAE-00151,27,Indian,Abu Dhabi,Business,Silver,49794.0,7855,3,4,2,0.97
+UAE-07116,26,Sri Lankan,Other UAE,Savings,Silver,34246.0,12391,4,8,2,0.97
+UAE-01904,55,Bangladeshi,Abu Dhabi,Savings,Bronze,11195.0,5316,1,11,2,0.97
+UAE-08414,54,American,Sharjah,Premium,Silver,5955.0,4789,4,5,3,0.97
+UAE-06521,39,Indian,Abu Dhabi,Savings,Silver,40760.0,18280,2,9,2,0.97
+UAE-01681,43,American,Dubai,Current,Silver,6933.0,12433,5,7,3,0.97
+UAE-01387,53,Pakistani,Dubai,Savings,Silver,35993.0,11807,3,6,2,0.97
+UAE-02908,46,Emirati,Dubai,Salary,Bronze,46619.0,12365,1,8,1,0.97
+UAE-01008,45,American,Abu Dhabi,Salary,Bronze,20851.0,3113,1,10,0,0.97
+UAE-04314,61,Filipino,Sharjah,Salary,Silver,43866.0,7723,3,7,2,0.97
+UAE-04185,60,British,Abu Dhabi,Current,Bronze,13533.0,4639,1,6,0,0.97
+UAE-00366,23,American,Dubai,Savings,Bronze,23523.0,11682,2,10,2,0.97
+UAE-00589,49,Indian,Sharjah,Salary,Silver,77305.0,12304,3,4,2,0.97
+UAE-08712,50,Indian,Sharjah,Business,Bronze,37726.0,4838,1,10,0,0.97
+UAE-06979,52,British,Ajman,Savings,Silver,48127.0,11624,2,11,3,0.97
+UAE-03855,48,Filipino,Dubai,Salary,Silver,52293.0,7555,3,5,2,0.965
+UAE-02571,42,Indian,Abu Dhabi,Savings,Bronze,24408.0,4820,1,63,3,0.965
+UAE-01291,22,Pakistani,Abu Dhabi,Savings,Silver,3965.0,7528,3,6,2,0.965
+UAE-06413,47,Emirati,Sharjah,Salary,Silver,36970.0,4872,4,8,2,0.965
+UAE-06383,25,Sri Lankan,Other UAE,Salary,Silver,87504.0,18444,3,10,3,0.965
+UAE-04305,45,British,Sharjah,Salary,Silver,38350.0,8351,4,4,3,0.965
+UAE-00684,24,Emirati,Dubai,Salary,Silver,25313.0,5323,3,2,3,0.965
+UAE-06510,39,Sri Lankan,Dubai,Current,Gold,168588.0,25336,3,4,3,0.965
+UAE-09333,32,Indian,Abu Dhabi,Current,Bronze,34142.0,4894,1,55,2,0.965
+UAE-01348,52,Indian,Dubai,Premium,Bronze,58214.0,8221,1,1,2,0.965
+UAE-03255,42,American,Dubai,Salary,Bronze,27570.0,7788,1,6,0,0.965
+UAE-06534,46,British,Dubai,Current,Gold,275637.0,39861,2,6,2,0.965
+UAE-07998,24,Egyptian,Dubai,Premium,Bronze,6474.0,2815,3,9,2,0.965
+UAE-09552,30,Indian,Ajman,Savings,Silver,50515.0,8437,3,8,3,0.965
+UAE-04767,27,Bangladeshi,Dubai,Current,Silver,14007.0,17505,5,5,2,0.965
+UAE-02331,43,Indian,Abu Dhabi,Savings,Bronze,35163.0,8031,1,2,0,0.965
+UAE-01400,51,Filipino,Abu Dhabi,Savings,Silver,80465.0,11756,3,4,2,0.965
+UAE-03694,39,Bangladeshi,Sharjah,Business,Platinum,229383.0,99909,1,62,2,0.965
+UAE-00963,35,Bangladeshi,Dubai,Savings,Bronze,61590.0,8331,2,2,2,0.965
+UAE-07166,29,Indian,Dubai,Savings,Bronze,29072.0,11748,2,8,2,0.965
+UAE-05566,64,Indian,Sharjah,Current,Bronze,42717.0,12118,1,7,0,0.965
+UAE-03928,61,Emirati,Sharjah,Salary,Silver,80575.0,18197,1,87,2,0.965
+UAE-09535,51,Filipino,Dubai,Business,Silver,42363.0,5337,3,4,3,0.965
+UAE-06909,46,Egyptian,Abu Dhabi,Current,Bronze,4133.0,7902,1,18,3,0.96
+UAE-00041,46,Pakistani,Ajman,Salary,Silver,86487.0,12344,3,7,2,0.96
+UAE-06439,24,Emirati,Dubai,Salary,Silver,10493.0,7593,3,11,3,0.96
+UAE-04825,44,Indian,Sharjah,Current,Bronze,10429.0,11818,1,15,2,0.96
+UAE-07027,26,British,Abu Dhabi,Savings,Bronze,17220.0,17718,1,36,3,0.96
+UAE-07385,60,Egyptian,Sharjah,Salary,Bronze,13872.0,7602,1,9,0,0.96
+UAE-07462,59,Emirati,Dubai,Current,Silver,82461.0,18344,2,10,2,0.96
+UAE-08696,28,American,Abu Dhabi,Premium,Bronze,16034.0,2632,2,7,2,0.96
+UAE-04830,60,Emirati,Abu Dhabi,Savings,Bronze,33288.0,8382,2,6,2,0.96
+UAE-08392,36,Sri Lankan,Abu Dhabi,Business,Bronze,22517.0,7616,2,11,3,0.96
+UAE-07679,39,Emirati,Ajman,Salary,Platinum,373428.0,100073,1,32,2,0.96
+UAE-04484,41,Indian,Ajman,Savings,Silver,124889.0,18489,2,9,3,0.96
+UAE-00943,62,Indian,Dubai,Salary,Silver,63486.0,12080,2,8,3,0.96
+UAE-09426,56,Other,Dubai,Salary,Gold,107016.0,59869,1,6,2,0.96
+UAE-05614,47,Other,Dubai,Savings,Bronze,32498.0,4525,1,117,2,0.96
+UAE-04098,57,American,Abu Dhabi,Salary,Bronze,6151.0,3031,2,3,2,0.96
+UAE-08307,46,Pakistani,Dubai,Current,Silver,67694.0,24921,1,14,2,0.96
+UAE-08208,25,Indian,Dubai,Savings,Gold,45407.0,25334,5,9,2,0.96
+UAE-02692,36,Emirati,Abu Dhabi,Savings,Bronze,59189.0,12101,1,6,0,0.96
+UAE-05980,45,British,Dubai,Premium,Platinum,547603.0,100026,3,1,2,0.96
+UAE-02080,31,Emirati,Ajman,Current,Bronze,32079.0,12016,2,10,2,0.96
+UAE-06986,58,Egyptian,Abu Dhabi,Salary,Silver,44392.0,7664,4,5,3,0.96
+UAE-03816,38,Pakistani,Abu Dhabi,Savings,Silver,3845.0,4523,5,9,2,0.955
+UAE-04157,64,Bangladeshi,Abu Dhabi,Salary,Silver,124513.0,18109,1,11,2,0.955
+UAE-03021,49,Bangladeshi,Abu Dhabi,Salary,Bronze,4910.0,2994,1,93,2,0.955
+UAE-02054,42,Filipino,Other UAE,Savings,Bronze,12197.0,2526,2,3,2,0.955
+UAE-06489,54,Emirati,Dubai,Savings,Bronze,31308.0,8233,1,81,2,0.955
+UAE-04033,44,Emirati,Sharjah,Premium,Silver,123145.0,18333,1,110,2,0.955
+UAE-03069,45,Emirati,Other UAE,Salary,Bronze,56137.0,8263,1,26,3,0.955
+UAE-03901,42,Pakistani,Dubai,Savings,Silver,18314.0,12245,5,6,2,0.955
+UAE-05117,25,Emirati,Abu Dhabi,Current,Bronze,14042.0,4576,2,7,2,0.955
+UAE-04801,50,Indian,Abu Dhabi,Savings,Bronze,25113.0,4506,1,45,2,0.955
+UAE-01488,26,Indian,Dubai,Business,Bronze,5065.0,3231,1,11,2,0.955
+UAE-08430,31,Egyptian,Abu Dhabi,Current,Bronze,87611.0,12163,1,1,0,0.955
+UAE-07016,42,Bangladeshi,Other UAE,Savings,Bronze,7077.0,2933,1,69,3,0.955
+UAE-08674,32,Indian,Ajman,Savings,Bronze,1600.0,3060,3,5,3,0.955
+UAE-08592,54,Other,Other UAE,Current,Silver,69264.0,12241,3,11,3,0.955
+UAE-08911,32,British,Other UAE,Current,Bronze,24420.0,12323,1,76,2,0.955
+UAE-07537,38,Filipino,Abu Dhabi,Premium,Gold,109459.0,24798,4,4,3,0.955
+UAE-08195,60,Sri Lankan,Other UAE,Salary,Bronze,20336.0,4931,3,4,3,0.955
+UAE-09709,64,British,Abu Dhabi,Salary,Bronze,34482.0,17683,1,58,3,0.955
+UAE-00947,56,Filipino,Other UAE,Premium,Bronze,43934.0,7800,1,10,2,0.955
+UAE-08215,42,Indian,Dubai,Salary,Bronze,54425.0,17503,1,4,0,0.955
+UAE-08240,35,Indian,Ajman,Current,Bronze,4304.0,4993,1,93,3,0.95
+UAE-02092,49,Sri Lankan,Abu Dhabi,Premium,Silver,78786.0,25491,1,47,2,0.95
+UAE-02195,55,Egyptian,Abu Dhabi,Salary,Bronze,14354.0,11975,2,10,2,0.95
+UAE-03433,31,Bangladeshi,Dubai,Savings,Bronze,68124.0,12299,1,29,3,0.95
+UAE-05069,48,Bangladeshi,Ajman,Current,Silver,49043.0,8181,3,7,2,0.95
+UAE-09987,59,Indian,Sharjah,Salary,Bronze,18762.0,2772,1,1,0,0.95
+UAE-00768,24,Indian,Other UAE,Current,Bronze,34784.0,4596,1,111,2,0.95
+UAE-03946,38,Emirati,Dubai,Current,Bronze,21225.0,3131,1,5,0,0.95
+UAE-04425,37,Other,Other UAE,Savings,Silver,117672.0,17876,1,37,3,0.95
+UAE-04356,28,Pakistani,Dubai,Current,Bronze,13710.0,4984,2,2,2,0.95
+UAE-08871,28,Filipino,Dubai,Salary,Bronze,16166.0,3354,1,4,2,0.95
+UAE-02072,40,Filipino,Other UAE,Savings,Bronze,34456.0,5082,1,3,2,0.95
+UAE-01005,34,Pakistani,Dubai,Salary,Bronze,28723.0,8296,2,6,2,0.95
+UAE-06530,58,Indian,Abu Dhabi,Savings,Silver,94854.0,17879,1,15,3,0.95
+UAE-06895,36,Bangladeshi,Abu Dhabi,Savings,Bronze,35631.0,4754,1,4,3,0.95
+UAE-07237,38,Filipino,Sharjah,Salary,Silver,58390.0,24772,1,37,2,0.95
+UAE-06867,33,Pakistani,Other UAE,Savings,Silver,153410.0,24664,2,11,3,0.95
+UAE-06550,47,Indian,Abu Dhabi,Current,Bronze,7669.0,8276,1,3,2,0.95
+UAE-07595,53,Sri Lankan,Sharjah,Current,Silver,29579.0,18460,4,3,2,0.95
+UAE-07501,49,Indian,Dubai,Current,Bronze,5491.0,2775,1,103,2,0.95
+UAE-03589,57,Pakistani,Dubai,Savings,Bronze,13386.0,3137,1,3,2,0.95
+UAE-00785,47,Indian,Sharjah,Premium,Bronze,37045.0,8041,1,9,2,0.945
+UAE-06879,55,Indian,Ajman,Savings,Bronze,35899.0,5431,1,118,2,0.945
+UAE-01212,30,Sri Lankan,Abu Dhabi,Current,Silver,54084.0,11860,4,2,2,0.945
+UAE-08660,57,Indian,Sharjah,Current,Silver,91258.0,11515,3,10,2,0.945
+UAE-00159,60,Bangladeshi,Abu Dhabi,Business,Silver,104403.0,24633,1,96,2,0.945
+UAE-07406,56,Emirati,Other UAE,Salary,Bronze,52048.0,7662,1,9,1,0.945
+UAE-02405,45,Other,Abu Dhabi,Salary,Bronze,15788.0,11814,1,5,2,0.945
+UAE-08811,31,Emirati,Dubai,Salary,Bronze,60034.0,11861,1,115,2,0.945
+UAE-02844,46,Indian,Dubai,Premium,Bronze,20410.0,8056,1,6,2,0.945
+UAE-03674,59,Filipino,Sharjah,Premium,Bronze,12657.0,2994,1,36,3,0.945
+UAE-02988,42,Indian,Dubai,Current,Gold,133935.0,24871,4,10,2,0.945
+UAE-07732,26,American,Sharjah,Salary,Bronze,65870.0,8373,1,1,0,0.945
+UAE-06022,36,Emirati,Abu Dhabi,Savings,Silver,69387.0,17530,3,10,2,0.94
+UAE-08487,61,Indian,Abu Dhabi,Savings,Silver,124959.0,18064,1,39,3,0.94
+UAE-04702,39,Indian,Other UAE,Current,Bronze,49116.0,18208,1,11,0,0.94
+UAE-00351,46,Pakistani,Dubai,Salary,Bronze,35916.0,5280,1,10,2,0.94
+UAE-03452,55,Sri Lankan,Sharjah,Salary,Bronze,10715.0,2753,2,3,2,0.94
+UAE-09549,43,Bangladeshi,Dubai,Savings,Bronze,14228.0,2978,3,3,2,0.94
+UAE-00051,35,Sri Lankan,Ajman,Current,Bronze,65163.0,12263,1,69,3,0.94
+UAE-03475,32,Bangladeshi,Dubai,Savings,Bronze,40026.0,5418,1,73,2,0.94
+UAE-04281,58,Indian,Dubai,Savings,Silver,76389.0,24663,2,1,2,0.94
+UAE-07735,64,Indian,Dubai,Salary,Bronze,2596.0,3124,1,118,2,0.94
+UAE-09580,64,Emirati,Other UAE,Salary,Silver,125239.0,17906,1,1,1,0.94
+UAE-09861,37,Indian,Dubai,Savings,Bronze,15913.0,7572,1,85,2,0.94
+UAE-01334,38,Indian,Abu Dhabi,Current,Bronze,55648.0,11988,1,11,0,0.94
+UAE-04121,40,Filipino,Abu Dhabi,Current,Bronze,62594.0,12179,1,111,2,0.94
+UAE-05788,50,Indian,Abu Dhabi,Salary,Bronze,22950.0,5271,1,2,0,0.94
+UAE-08814,27,Sri Lankan,Sharjah,Premium,Bronze,8832.0,2793,3,10,2,0.935
+UAE-00722,60,Egyptian,Dubai,Premium,Bronze,15737.0,8463,1,6,1,0.935
+UAE-00735,36,Indian,Dubai,Savings,Bronze,33631.0,11944,1,107,2,0.935
+UAE-03402,59,British,Ajman,Savings,Bronze,14213.0,2915,1,8,1,0.935
+UAE-04228,24,Indian,Dubai,Current,Bronze,38866.0,5174,2,9,3,0.935
+UAE-01630,45,Indian,Dubai,Current,Bronze,11047.0,5418,1,4,0,0.935
+UAE-02608,39,American,Sharjah,Savings,Silver,70310.0,18356,2,6,3,0.935
+UAE-03676,52,Sri Lankan,Sharjah,Salary,Silver,29994.0,4684,3,4,2,0.935
+UAE-08468,63,Emirati,Abu Dhabi,Savings,Bronze,7867.0,12313,1,1,1,0.935
+UAE-05333,30,Pakistani,Sharjah,Salary,Bronze,38675.0,12404,1,25,2,0.935
+UAE-01179,40,Indian,Abu Dhabi,Current,Bronze,31986.0,11931,1,81,3,0.935
+UAE-06207,55,Indian,Abu Dhabi,Salary,Bronze,87182.0,11530,1,9,0,0.935
+UAE-07619,43,Sri Lankan,Other UAE,Premium,Bronze,88515.0,12265,1,35,2,0.935
+UAE-05959,49,Filipino,Sharjah,Savings,Bronze,21522.0,11752,1,2,0,0.935
+UAE-07928,48,Sri Lankan,Abu Dhabi,Savings,Bronze,25824.0,3307,2,1,2,0.935
+UAE-00415,33,Filipino,Abu Dhabi,Savings,Silver,117161.0,17586,1,5,1,0.935
+UAE-02354,32,Other,Other UAE,Salary,Bronze,79535.0,17513,1,2,2,0.935
+UAE-03880,24,Emirati,Abu Dhabi,Salary,Bronze,12758.0,3074,1,1,0,0.935
+UAE-00878,36,Sri Lankan,Abu Dhabi,Salary,Silver,103644.0,18399,1,45,2,0.935
+UAE-07372,63,Emirati,Sharjah,Current,Bronze,16755.0,4791,1,3,0,0.935
+UAE-05040,22,Filipino,Abu Dhabi,Current,Bronze,19815.0,3030,1,27,2,0.935
+UAE-01457,58,Egyptian,Abu Dhabi,Current,Bronze,66833.0,17549,1,71,3,0.935
+UAE-00373,63,Indian,Abu Dhabi,Current,Silver,171777.0,24575,1,87,2,0.935
+UAE-03933,22,Filipino,Dubai,Current,Bronze,15771.0,8087,1,10,3,0.93
+UAE-03881,43,Pakistani,Other UAE,Salary,Bronze,66038.0,8444,1,11,0,0.93
+UAE-09712,31,Sri Lankan,Dubai,Premium,Bronze,12680.0,2718,1,19,2,0.93
+UAE-09716,42,Emirati,Abu Dhabi,Salary,Silver,89133.0,17867,1,8,1,0.93
+UAE-00223,41,Other,Abu Dhabi,Current,Bronze,14763.0,12095,1,8,2,0.93
+UAE-01495,61,Pakistani,Dubai,Salary,Bronze,23489.0,3372,1,74,3,0.93
+UAE-08901,43,Egyptian,Dubai,Current,Bronze,19453.0,2715,1,12,3,0.93
+UAE-05208,51,Indian,Other UAE,Premium,Bronze,64987.0,12301,1,6,0,0.93
+UAE-06796,39,Pakistani,Dubai,Savings,Silver,10083.0,17891,2,10,2,0.93
+UAE-06476,44,Pakistani,Sharjah,Current,Gold,219544.0,40381,1,32,2,0.93
+UAE-07700,26,Other,Abu Dhabi,Savings,Bronze,25214.0,7732,1,25,3,0.93
+UAE-06202,53,Indian,Ajman,Savings,Bronze,28418.0,5113,1,4,0,0.93
+UAE-02021,50,Sri Lankan,Sharjah,Savings,Bronze,72726.0,12006,1,4,0,0.93
+UAE-07759,57,Other,Ajman,Salary,Bronze,57942.0,8462,1,68,3,0.93
+UAE-08123,52,Indian,Dubai,Salary,Bronze,5423.0,2817,1,6,1,0.93
+UAE-08207,26,Indian,Other UAE,Salary,Bronze,17211.0,7995,1,55,3,0.93
+UAE-08838,57,Other,Dubai,Current,Gold,210959.0,100347,1,40,2,0.93
+UAE-08218,29,Indian,Abu Dhabi,Salary,Bronze,23188.0,3021,1,7,0,0.93
+UAE-04534,56,American,Abu Dhabi,Premium,Silver,132290.0,17673,1,16,2,0.93
+UAE-08429,29,Indian,Dubai,Salary,Bronze,35115.0,4678,1,43,3,0.93
+UAE-04663,63,Pakistani,Dubai,Current,Bronze,44182.0,12459,1,81,2,0.93
+UAE-09414,33,American,Abu Dhabi,Current,Silver,97826.0,24898,1,104,3,0.925
+UAE-06939,48,Indian,Abu Dhabi,Business,Silver,109759.0,24590,1,27,2,0.925
+UAE-06885,63,Filipino,Abu Dhabi,Savings,Bronze,4945.0,3235,1,111,2,0.925
+UAE-08910,26,Indian,Abu Dhabi,Premium,Bronze,38065.0,18472,1,93,2,0.925
+UAE-04411,60,Egyptian,Sharjah,Current,Bronze,30476.0,8107,1,109,2,0.925
+UAE-06434,54,Bangladeshi,Abu Dhabi,Savings,Bronze,17246.0,2981,1,114,2,0.925
+UAE-04424,38,Indian,Sharjah,Salary,Gold,236026.0,39988,1,14,2,0.925
+UAE-05253,29,Emirati,Other UAE,Salary,Bronze,45231.0,11526,1,9,2,0.925
+UAE-09577,36,Pakistani,Other UAE,Premium,Bronze,65081.0,11607,1,118,2,0.925
+UAE-09428,35,British,Abu Dhabi,Current,Bronze,41823.0,18038,1,26,2,0.925
+UAE-07792,54,American,Abu Dhabi,Current,Silver,102458.0,17550,3,1,2,0.925
+UAE-08438,46,Emirati,Sharjah,Savings,Gold,49824.0,59918,3,1,2,0.925
+UAE-09587,59,Filipino,Dubai,Savings,Bronze,13697.0,5111,1,106,2,0.925
+UAE-05349,31,Pakistani,Abu Dhabi,Savings,Bronze,15770.0,17919,1,104,2,0.925
+UAE-03446,44,Egyptian,Abu Dhabi,Salary,Bronze,15924.0,2868,1,4,0,0.925
+UAE-04700,25,Emirati,Sharjah,Salary,Silver,15493.0,11740,3,11,3,0.925
+UAE-01292,46,Filipino,Sharjah,Premium,Gold,121973.0,24636,4,1,2,0.925
+UAE-01219,64,Bangladeshi,Dubai,Current,Bronze,17557.0,2558,1,5,1,0.925
+UAE-00084,28,Egyptian,Sharjah,Salary,Bronze,44713.0,8360,1,9,1,0.925
+UAE-09173,46,Indian,Sharjah,Current,Bronze,27657.0,11652,1,39,2,0.92
+UAE-04930,63,Other,Dubai,Salary,Silver,139906.0,17545,1,31,2,0.92
+UAE-07596,49,American,Sharjah,Business,Bronze,3360.0,5250,1,1,0,0.92
+UAE-07034,54,Emirati,Dubai,Salary,Bronze,89185.0,11596,1,54,3,0.92
+UAE-07628,38,American,Other UAE,Salary,Silver,124928.0,17625,1,35,2,0.92
+UAE-09209,58,Emirati,Dubai,Savings,Bronze,57715.0,8129,1,11,1,0.92
+UAE-07900,63,Sri Lankan,Sharjah,Savings,Bronze,38084.0,18454,1,11,0,0.92
+UAE-06244,38,Egyptian,Ajman,Salary,Gold,142720.0,99797,1,115,3,0.92
+UAE-01443,63,Indian,Sharjah,Salary,Gold,264476.0,59589,1,58,2,0.92
+UAE-09041,57,Emirati,Other UAE,Salary,Bronze,66001.0,18243,1,1,0,0.92
+UAE-07012,31,American,Other UAE,Current,Bronze,59001.0,11775,1,1,0,0.92
+UAE-08259,22,Indian,Dubai,Current,Bronze,22555.0,5212,1,87,2,0.92
+UAE-06469,38,Indian,Abu Dhabi,Savings,Silver,99103.0,18247,1,5,0,0.92
+UAE-08702,62,Other,Dubai,Salary,Bronze,39707.0,4976,1,8,2,0.92
+UAE-00648,49,Indian,Sharjah,Savings,Bronze,41625.0,5233,1,54,2,0.92
+UAE-09449,36,Emirati,Sharjah,Salary,Bronze,15956.0,7994,1,42,3,0.92
+UAE-05860,25,Emirati,Sharjah,Premium,Bronze,13099.0,3096,1,31,2,0.92
+UAE-05046,63,Sri Lankan,Abu Dhabi,Salary,Bronze,20369.0,11756,1,43,2,0.92
+UAE-09894,49,Indian,Sharjah,Current,Bronze,10728.0,12219,1,13,3,0.92
+UAE-09533,45,Emirati,Abu Dhabi,Salary,Bronze,24576.0,4515,1,4,3,0.92
+UAE-00081,36,Indian,Ajman,Current,Bronze,17960.0,8265,1,3,0,0.92
+UAE-07524,23,Egyptian,Abu Dhabi,Salary,Bronze,23114.0,17662,1,49,2,0.92
+UAE-02483,42,American,Dubai,Premium,Bronze,12934.0,5130,1,7,0,0.92
+UAE-00066,35,Other,Abu Dhabi,Savings,Bronze,62254.0,11626,1,16,2,0.92
+UAE-08483,49,Filipino,Dubai,Current,Bronze,43381.0,7633,1,7,0,0.915
+UAE-01040,46,British,Abu Dhabi,Business,Bronze,5257.0,4765,1,3,1,0.915
+UAE-02463,30,British,Dubai,Current,Bronze,1753.0,2619,3,5,0,0.915
+UAE-01668,39,British,Dubai,Savings,Bronze,24868.0,5001,1,49,2,0.915
+UAE-00612,41,Emirati,Other UAE,Savings,Bronze,3598.0,4966,1,69,2,0.915
+UAE-02209,44,Emirati,Dubai,Current,Bronze,40668.0,17759,1,4,0,0.915
+UAE-07282,56,Sri Lankan,Other UAE,Savings,Bronze,51130.0,11829,1,3,3,0.915
+UAE-01336,47,Bangladeshi,Other UAE,Savings,Silver,92627.0,11949,3,6,2,0.915
+UAE-03293,38,Bangladeshi,Dubai,Salary,Bronze,43242.0,7775,1,83,2,0.915
+UAE-09545,51,Indian,Abu Dhabi,Savings,Bronze,14739.0,8284,1,22,3,0.915
+UAE-09381,30,American,Dubai,Savings,Bronze,38513.0,5238,1,97,2,0.915
+UAE-01307,38,British,Dubai,Current,Bronze,64675.0,17889,1,10,0,0.915
+UAE-06150,28,Indian,Abu Dhabi,Savings,Silver,110259.0,17645,1,1,1,0.915
+UAE-08395,24,Pakistani,Abu Dhabi,Current,Silver,54297.0,25293,1,98,3,0.91
+UAE-02776,24,Pakistani,Ajman,Salary,Bronze,17449.0,11955,1,28,3,0.91
+UAE-07527,23,Indian,Ajman,Salary,Silver,18968.0,5066,4,10,2,0.91
+UAE-00955,46,Pakistani,Dubai,Current,Silver,185659.0,24642,1,29,3,0.91
+UAE-04806,42,Indian,Dubai,Salary,Bronze,2987.0,3110,1,4,0,0.91
+UAE-07910,59,Pakistani,Sharjah,Current,Bronze,7033.0,7988,1,19,2,0.91
+UAE-02573,60,Indian,Abu Dhabi,Business,Bronze,55175.0,7806,1,3,0,0.91
+UAE-05128,24,Indian,Sharjah,Savings,Silver,79963.0,24743,1,31,2,0.91
+UAE-00005,29,Indian,Abu Dhabi,Savings,Silver,140682.0,17882,1,74,3,0.91
+UAE-05093,40,British,Abu Dhabi,Savings,Bronze,20327.0,4910,3,2,2,0.91
+UAE-04952,30,Egyptian,Abu Dhabi,Salary,Silver,87046.0,17971,1,18,3,0.91
+UAE-05375,49,Indian,Sharjah,Premium,Silver,73954.0,24615,1,4,0,0.91
+UAE-00297,48,Sri Lankan,Dubai,Savings,Bronze,74561.0,18063,1,114,2,0.91
+UAE-08877,23,Other,Abu Dhabi,Current,Silver,71176.0,17549,2,1,2,0.91
+UAE-05809,29,Filipino,Sharjah,Current,Silver,106942.0,17757,1,55,3,0.91
+UAE-05631,44,American,Abu Dhabi,Business,Bronze,5697.0,7742,2,9,2,0.91
+UAE-09473,53,Indian,Abu Dhabi,Savings,Bronze,64535.0,8262,1,15,2,0.91
+UAE-03703,50,Indian,Abu Dhabi,Premium,Bronze,15805.0,5437,3,7,3,0.91
+UAE-06466,36,Indian,Dubai,Current,Bronze,3016.0,2523,1,18,0,0.91
+UAE-04932,61,Bangladeshi,Abu Dhabi,Business,Bronze,20287.0,2579,1,7,1,0.91
+UAE-04024,60,Indian,Sharjah,Current,Bronze,2608.0,5131,1,29,3,0.91
+UAE-06501,61,American,Abu Dhabi,Salary,Gold,99532.0,39994,3,9,3,0.905
+UAE-07911,52,Emirati,Sharjah,Premium,Bronze,18678.0,4702,1,4,0,0.905
+UAE-03412,44,Pakistani,Abu Dhabi,Salary,Bronze,28441.0,7578,2,5,2,0.905
+UAE-03559,49,Emirati,Abu Dhabi,Current,Bronze,39600.0,5424,1,3,0,0.905
+UAE-02008,46,Emirati,Dubai,Savings,Bronze,3864.0,2626,3,7,1,0.905
+UAE-00210,37,British,Ajman,Premium,Silver,69099.0,17999,3,6,1,0.905
+UAE-03349,51,Indian,Abu Dhabi,Savings,Bronze,4085.0,2736,1,42,2,0.905
+UAE-06561,37,Indian,Dubai,Salary,Bronze,25490.0,8208,1,10,1,0.905
+UAE-06306,28,Indian,Sharjah,Savings,Bronze,2812.0,4824,1,3,0,0.905
+UAE-03775,50,Bangladeshi,Sharjah,Savings,Silver,5599.0,7863,5,10,3,0.905
+UAE-08748,47,British,Sharjah,Savings,Bronze,13763.0,5476,1,8,0,0.905
+UAE-00869,57,Bangladeshi,Abu Dhabi,Premium,Bronze,27994.0,8268,1,10,0,0.9
+UAE-00889,47,Filipino,Other UAE,Current,Bronze,17930.0,7529,1,7,0,0.9
+UAE-02153,44,Filipino,Abu Dhabi,Savings,Bronze,86359.0,12422,1,4,1,0.9
+UAE-01378,23,Filipino,Other UAE,Salary,Silver,185006.0,25051,1,15,2,0.9
+UAE-00244,23,Indian,Dubai,Current,Bronze,35952.0,7978,2,7,2,0.9
+UAE-08499,48,Indian,Abu Dhabi,Current,Bronze,22562.0,8315,1,3,0,0.9
+UAE-05126,23,Indian,Abu Dhabi,Business,Bronze,28034.0,5295,1,6,0,0.9
+UAE-00277,57,Bangladeshi,Abu Dhabi,Business,Silver,29217.0,4932,3,9,2,0.9
+UAE-09324,44,Indian,Other UAE,Current,Silver,87664.0,18128,1,2,0,0.895
+UAE-00504,45,Indian,Other UAE,Savings,Bronze,3815.0,4547,1,25,1,0.895
+UAE-05575,29,Indian,Abu Dhabi,Savings,Bronze,9413.0,4563,1,8,0,0.895
+UAE-07297,56,Egyptian,Ajman,Savings,Bronze,2647.0,2747,1,5,0,0.895
+UAE-05650,36,British,Abu Dhabi,Current,Bronze,57332.0,7824,1,3,2,0.895
+UAE-03613,33,Sri Lankan,Dubai,Business,Bronze,4819.0,5492,1,20,0,0.89
+UAE-04200,49,Filipino,Dubai,Current,Bronze,73013.0,12169,1,89,2,0.89
+UAE-04936,45,Indian,Ajman,Salary,Bronze,27293.0,4903,1,8,0,0.89
+UAE-07322,38,Filipino,Dubai,Savings,Silver,61066.0,24678,1,3,1,0.89
+UAE-05379,63,Other,Ajman,Current,Bronze,23472.0,5173,1,2,0,0.89
+UAE-00816,39,British,Dubai,Savings,Bronze,2510.0,3169,2,1,0,0.89
+UAE-04637,47,Emirati,Dubai,Savings,Silver,145593.0,18244,1,24,2,0.89
+UAE-01313,29,Other,Sharjah,Current,Bronze,29251.0,5436,1,61,2,0.89
+UAE-03937,55,Pakistani,Dubai,Premium,Bronze,51142.0,7711,1,9,0,0.89
+UAE-04241,42,Filipino,Other UAE,Salary,Bronze,33163.0,8356,2,8,2,0.89
+UAE-01631,33,Egyptian,Ajman,Savings,Bronze,4470.0,5497,1,98,0,0.89
+UAE-00856,27,Pakistani,Abu Dhabi,Savings,Bronze,41692.0,7846,1,6,0,0.89
+UAE-00736,51,Indian,Dubai,Salary,Gold,47541.0,24921,5,7,2,0.89
+UAE-03237,50,Other,Other UAE,Salary,Silver,80730.0,25345,1,11,0,0.89
+UAE-06272,22,British,Dubai,Salary,Bronze,79256.0,12385,1,96,2,0.89
+UAE-07099,38,British,Dubai,Premium,Silver,46978.0,18205,2,2,1,0.885
+UAE-05470,57,Indian,Dubai,Savings,Bronze,29780.0,7500,1,5,0,0.885
+UAE-02625,26,Emirati,Abu Dhabi,Savings,Bronze,24862.0,3242,1,9,1,0.885
+UAE-04923,62,Bangladeshi,Other UAE,Premium,Bronze,54968.0,8290,2,4,2,0.885
+UAE-09653,55,Other,Dubai,Current,Bronze,20843.0,8297,1,84,2,0.885
+UAE-01088,64,Indian,Dubai,Savings,Bronze,13073.0,2693,1,4,2,0.885
+UAE-04179,63,Emirati,Dubai,Premium,Bronze,54962.0,17806,1,3,0,0.885
+UAE-02241,48,Pakistani,Abu Dhabi,Savings,Silver,74772.0,24963,1,101,2,0.88
+UAE-06580,47,Filipino,Dubai,Current,Bronze,25397.0,11637,1,2,0,0.88
+UAE-03171,24,Indian,Other UAE,Savings,Silver,97638.0,18086,1,4,0,0.88
+UAE-03872,58,Indian,Ajman,Current,Bronze,37981.0,12153,1,26,2,0.88
+UAE-06099,46,Indian,Sharjah,Savings,Bronze,29193.0,12487,1,37,2,0.88
+UAE-06267,54,Indian,Sharjah,Current,Silver,1809.0,3448,4,29,3,0.88
+UAE-09531,61,Bangladeshi,Dubai,Savings,Bronze,21503.0,2717,2,3,2,0.88
+UAE-09690,36,Other,Dubai,Savings,Platinum,662404.0,99526,1,22,2,0.88
+UAE-07530,58,Indian,Abu Dhabi,Salary,Bronze,52044.0,11850,1,8,0,0.88
+UAE-07139,40,Indian,Abu Dhabi,Current,Bronze,3352.0,2514,1,61,0,0.88
+UAE-03392,55,Other,Sharjah,Savings,Bronze,2880.0,3100,3,1,0,0.88
+UAE-02263,34,Pakistani,Dubai,Salary,Bronze,50931.0,12170,1,81,2,0.875
+UAE-00556,38,Emirati,Dubai,Savings,Bronze,18941.0,5142,2,5,2,0.875
+UAE-03974,22,Indian,Abu Dhabi,Salary,Bronze,22742.0,11678,1,47,2,0.875
+UAE-02466,35,Pakistani,Ajman,Salary,Bronze,4915.0,5235,1,34,0,0.875
+UAE-03006,33,Emirati,Other UAE,Current,Bronze,33250.0,4684,1,42,3,0.875
+UAE-03414,48,Filipino,Abu Dhabi,Salary,Silver,2655.0,2555,4,3,0,0.875
+UAE-05398,59,Other,Other UAE,Business,Bronze,17741.0,4659,1,5,1,0.875
+UAE-06660,56,Indian,Abu Dhabi,Current,Silver,164950.0,40185,1,91,2,0.875
+UAE-01627,55,Sri Lankan,Dubai,Salary,Bronze,10882.0,11653,1,6,1,0.875
+UAE-04731,33,British,Dubai,Business,Bronze,21267.0,5412,1,2,1,0.875
+UAE-02445,57,Other,Dubai,Savings,Bronze,18554.0,8021,1,1,1,0.875
+UAE-08113,22,Sri Lankan,Dubai,Salary,Bronze,26562.0,11829,1,102,2,0.875
+UAE-07697,58,Egyptian,Dubai,Current,Bronze,2577.0,4999,1,40,2,0.875
+UAE-09537,37,Indian,Ajman,Savings,Silver,98062.0,25245,1,9,0,0.87
+UAE-06031,36,Indian,Other UAE,Savings,Bronze,4049.0,5456,1,68,0,0.87
+UAE-01912,47,Other,Dubai,Salary,Bronze,2514.0,3337,1,57,2,0.87
+UAE-09112,30,Indian,Dubai,Current,Bronze,4182.0,2870,3,62,2,0.87
+UAE-07957,49,Indian,Ajman,Current,Bronze,39959.0,11827,2,9,0,0.87
+UAE-09508,41,Pakistani,Dubai,Premium,Bronze,21397.0,7689,1,3,0,0.87
+UAE-01271,55,Indian,Dubai,Savings,Bronze,49914.0,7613,2,94,3,0.865
+UAE-05975,56,Indian,Abu Dhabi,Current,Bronze,4923.0,3102,2,4,0,0.865
+UAE-06770,29,Emirati,Abu Dhabi,Salary,Silver,101008.0,24696,2,6,1,0.865
+UAE-01353,63,Indian,Dubai,Savings,Bronze,25825.0,5091,1,10,0,0.865
+UAE-05679,51,Indian,Dubai,Savings,Bronze,25399.0,18427,1,12,2,0.865
+UAE-07149,39,Bangladeshi,Dubai,Current,Silver,118739.0,18381,1,3,0,0.865
+UAE-09988,33,Pakistani,Ajman,Salary,Bronze,43862.0,18416,1,7,0,0.865
+UAE-05927,64,Bangladeshi,Dubai,Salary,Bronze,80529.0,11990,1,7,0,0.865
+UAE-05494,36,Emirati,Abu Dhabi,Salary,Bronze,67367.0,17964,1,6,0,0.865
+UAE-03108,57,British,Other UAE,Current,Bronze,84266.0,12049,1,5,0,0.865
+UAE-00422,49,Bangladeshi,Sharjah,Salary,Bronze,4063.0,7742,1,68,2,0.86
+UAE-00840,43,Other,Dubai,Current,Silver,107217.0,17512,1,36,2,0.86
+UAE-01038,61,Indian,Dubai,Salary,Bronze,32115.0,11662,1,21,2,0.86
+UAE-06092,43,Sri Lankan,Other UAE,Salary,Bronze,15352.0,4557,1,64,2,0.86
+UAE-01567,38,Filipino,Abu Dhabi,Salary,Bronze,61340.0,11983,1,70,2,0.86
+UAE-07261,34,Other,Abu Dhabi,Savings,Bronze,23263.0,5331,1,1,0,0.86
+UAE-00065,57,Filipino,Dubai,Current,Bronze,22162.0,4949,1,20,2,0.86
+UAE-00692,42,Sri Lankan,Dubai,Business,Silver,97917.0,17554,1,7,0,0.86
+UAE-01584,32,Pakistani,Dubai,Salary,Silver,58039.0,40000,1,107,2,0.86
+UAE-06715,41,British,Abu Dhabi,Business,Bronze,31610.0,4794,2,8,0,0.86
+UAE-02237,36,Filipino,Sharjah,Current,Silver,102904.0,18251,1,4,0,0.86
+UAE-03953,57,Bangladeshi,Abu Dhabi,Savings,Bronze,23872.0,5239,2,8,2,0.86
+UAE-01849,29,Filipino,Abu Dhabi,Salary,Bronze,36425.0,8449,2,9,2,0.855
+UAE-09936,31,British,Dubai,Current,Bronze,4874.0,7984,2,6,1,0.855
+UAE-09904,52,Pakistani,Abu Dhabi,Savings,Silver,96463.0,24666,1,17,3,0.855
+UAE-08936,31,Emirati,Abu Dhabi,Savings,Bronze,22682.0,5181,1,75,2,0.855
+UAE-05545,38,Egyptian,Abu Dhabi,Premium,Bronze,1662.0,2849,1,34,3,0.855
+UAE-09157,30,Pakistani,Other UAE,Business,Bronze,4332.0,5220,1,61,1,0.855
+UAE-00739,26,Other,Dubai,Salary,Bronze,20453.0,2824,1,3,0,0.855
+UAE-07188,36,Indian,Dubai,Savings,Bronze,2251.0,3189,2,9,1,0.855
+UAE-07036,35,Sri Lankan,Dubai,Premium,Bronze,2537.0,4935,1,30,0,0.85
+UAE-08799,35,Egyptian,Dubai,Current,Bronze,5703.0,7515,2,2,2,0.85
+UAE-00267,46,Other,Other UAE,Savings,Silver,114077.0,39654,1,5,0,0.85
+UAE-01499,34,American,Dubai,Salary,Bronze,55200.0,11961,1,92,3,0.85
+UAE-03636,55,Indian,Dubai,Salary,Silver,3803.0,2515,4,6,0,0.85
+UAE-08727,27,Other,Abu Dhabi,Premium,Bronze,55102.0,8149,1,5,3,0.85
+UAE-01051,49,British,Sharjah,Current,Bronze,2844.0,2546,2,64,2,0.85
+UAE-07976,46,Bangladeshi,Dubai,Current,Bronze,26213.0,17520,1,107,3,0.85
+UAE-07787,62,Bangladeshi,Abu Dhabi,Business,Bronze,4794.0,3276,1,14,1,0.85
+UAE-01349,51,Filipino,Sharjah,Current,Gold,193684.0,59644,2,63,2,0.85
+UAE-02249,46,Pakistani,Dubai,Current,Bronze,25395.0,8349,1,12,2,0.845
+UAE-03590,47,Sri Lankan,Abu Dhabi,Current,Bronze,66262.0,8320,2,2,0,0.845
+UAE-08820,48,British,Dubai,Current,Bronze,58378.0,7706,1,1,0,0.845
+UAE-06421,37,Bangladeshi,Abu Dhabi,Savings,Silver,98372.0,17581,2,6,1,0.84
+UAE-02752,59,Filipino,Abu Dhabi,Savings,Bronze,64370.0,8382,1,9,0,0.84
+UAE-07977,23,Indian,Dubai,Salary,Platinum,420506.0,99795,3,69,3,0.84
+UAE-01647,24,American,Abu Dhabi,Current,Bronze,36077.0,11836,1,79,2,0.84
+UAE-02563,25,Emirati,Dubai,Current,Bronze,16920.0,3307,1,26,2,0.84
+UAE-01190,23,Bangladeshi,Dubai,Current,Bronze,31341.0,5425,1,25,3,0.84
+UAE-01236,58,Indian,Abu Dhabi,Savings,Silver,2715.0,5083,5,5,1,0.84
+UAE-05108,22,Indian,Dubai,Savings,Bronze,15361.0,2710,1,6,0,0.84
+UAE-07848,44,Emirati,Dubai,Salary,Bronze,39292.0,8493,1,71,3,0.84
+UAE-05682,29,Indian,Other UAE,Salary,Silver,2360.0,3328,4,116,3,0.84
+UAE-03597,61,Bangladeshi,Sharjah,Salary,Bronze,3915.0,5214,3,5,0,0.84
+UAE-03442,43,Sri Lankan,Dubai,Savings,Bronze,52570.0,8023,1,2,0,0.835
+UAE-08667,60,Indian,Ajman,Savings,Bronze,38513.0,7513,2,28,2,0.835
+UAE-01969,46,Bangladeshi,Abu Dhabi,Salary,Platinum,330682.0,59657,4,36,2,0.835
+UAE-01961,36,Other,Abu Dhabi,Savings,Gold,191582.0,60471,1,20,2,0.835
+UAE-03050,50,Egyptian,Dubai,Savings,Bronze,9526.0,8327,1,10,0,0.835
+UAE-02384,29,Other,Dubai,Salary,Silver,72784.0,17551,4,1,0,0.835
+UAE-06898,26,Emirati,Abu Dhabi,Current,Bronze,12465.0,7713,2,1,0,0.835
+UAE-04203,43,Filipino,Dubai,Savings,Bronze,34771.0,7837,1,63,2,0.835
+UAE-05532,53,Indian,Abu Dhabi,Salary,Bronze,23424.0,3215,1,73,2,0.835
+UAE-01721,30,Emirati,Dubai,Savings,Bronze,7064.0,2964,1,44,2,0.835
+UAE-01045,57,Indian,Other UAE,Salary,Silver,58100.0,25263,1,10,1,0.835
+UAE-08991,51,American,Dubai,Current,Bronze,91429.0,12168,1,5,1,0.835
+UAE-00637,49,Other,Sharjah,Salary,Bronze,25448.0,5217,1,61,3,0.835
+UAE-01092,27,British,Dubai,Savings,Bronze,41062.0,8326,1,56,2,0.83
+UAE-08632,37,Other,Other UAE,Premium,Bronze,21030.0,4696,1,10,0,0.83
+UAE-07431,31,American,Abu Dhabi,Savings,Bronze,3468.0,3379,1,28,0,0.83
+UAE-02111,60,Filipino,Abu Dhabi,Savings,Bronze,4199.0,4588,1,1,0,0.83
+UAE-04537,52,Emirati,Dubai,Salary,Silver,100506.0,18263,1,111,2,0.83
+UAE-06987,42,American,Dubai,Salary,Gold,118336.0,59857,1,9,0,0.83
+UAE-06574,64,Bangladeshi,Abu Dhabi,Savings,Bronze,18597.0,18129,1,4,1,0.83
+UAE-03979,61,Sri Lankan,Dubai,Savings,Silver,91932.0,17814,1,3,0,0.825
+UAE-04099,23,Sri Lankan,Dubai,Salary,Bronze,65214.0,18318,1,1,0,0.825
+UAE-03092,60,Indian,Dubai,Savings,Bronze,37864.0,11978,1,2,0,0.825
+UAE-07187,25,Indian,Sharjah,Savings,Bronze,2754.0,5260,1,30,0,0.825
+UAE-01697,23,Filipino,Dubai,Current,Bronze,11063.0,5482,1,63,2,0.825
+UAE-08374,61,Indian,Abu Dhabi,Salary,Silver,93279.0,11798,2,95,3,0.825
+UAE-02716,33,British,Ajman,Premium,Bronze,60026.0,8341,1,51,3,0.825
+UAE-00060,50,Pakistani,Sharjah,Current,Bronze,4353.0,7654,1,54,0,0.825
+UAE-04103,40,Bangladeshi,Abu Dhabi,Current,Platinum,792409.0,100283,1,35,2,0.825
+UAE-01609,43,Indian,Dubai,Savings,Bronze,38146.0,7626,1,74,2,0.825
+UAE-09893,35,Pakistani,Dubai,Savings,Gold,170379.0,59508,1,1,1,0.825
+UAE-07487,59,Indian,Sharjah,Savings,Bronze,48472.0,8450,1,105,2,0.825
+UAE-03938,62,Egyptian,Other UAE,Salary,Bronze,47199.0,11637,1,68,3,0.825
+UAE-09081,22,Pakistani,Sharjah,Savings,Bronze,28028.0,8435,1,10,1,0.825
+UAE-03709,34,Indian,Dubai,Business,Bronze,4056.0,2671,2,47,2,0.825
+UAE-09016,30,Pakistani,Dubai,Salary,Bronze,24296.0,17923,1,2,0,0.825
+UAE-01461,24,British,Dubai,Premium,Bronze,20669.0,5406,1,75,2,0.825
+UAE-06037,39,Pakistani,Sharjah,Savings,Silver,108158.0,18209,1,23,2,0.82
+UAE-06054,34,Indian,Other UAE,Salary,Bronze,3083.0,2732,1,97,0,0.82
+UAE-01166,37,Pakistani,Dubai,Savings,Bronze,7546.0,7774,1,10,1,0.82
+UAE-02682,64,Indian,Abu Dhabi,Current,Bronze,33285.0,5010,1,6,0,0.82
+UAE-04896,29,Indian,Ajman,Current,Bronze,10180.0,8192,1,2,0,0.82
+UAE-04367,61,Indian,Sharjah,Salary,Silver,80122.0,25402,1,110,2,0.82
+UAE-04385,63,British,Sharjah,Savings,Bronze,3682.0,5156,2,76,2,0.82
+UAE-05089,35,Indian,Dubai,Current,Gold,214793.0,59566,3,8,2,0.82
+UAE-04519,48,Bangladeshi,Dubai,Current,Bronze,55858.0,8224,1,108,3,0.82
+UAE-08625,42,Indian,Other UAE,Savings,Silver,45804.0,25284,1,7,1,0.82
+UAE-05244,33,Pakistani,Abu Dhabi,Premium,Bronze,2031.0,2787,2,82,2,0.82
+UAE-01976,56,Emirati,Other UAE,Salary,Bronze,27186.0,4535,1,12,2,0.82
+UAE-00116,56,Sri Lankan,Sharjah,Premium,Bronze,33208.0,12413,2,9,0,0.815
+UAE-02479,62,Indian,Other UAE,Current,Bronze,3588.0,2634,1,20,1,0.815
+UAE-04520,53,Indian,Dubai,Savings,Bronze,52928.0,7874,1,17,2,0.815
+UAE-00332,45,Emirati,Abu Dhabi,Savings,Silver,34802.0,4592,5,4,0,0.815
+UAE-02737,22,Filipino,Other UAE,Current,Bronze,46521.0,11685,1,5,1,0.815
+UAE-05551,50,Bangladeshi,Abu Dhabi,Salary,Bronze,45484.0,18405,1,57,3,0.815
+UAE-07225,31,Indian,Abu Dhabi,Current,Bronze,18438.0,24589,1,78,2,0.815
+UAE-05129,29,Egyptian,Abu Dhabi,Current,Bronze,80377.0,11926,1,9,0,0.815
+UAE-09901,64,Indian,Dubai,Current,Bronze,34930.0,4994,2,89,2,0.815
+UAE-00370,46,Sri Lankan,Dubai,Premium,Bronze,5594.0,8307,1,5,1,0.815
+UAE-07658,31,Filipino,Dubai,Savings,Bronze,3826.0,2905,3,16,2,0.815
+UAE-07718,25,Indian,Abu Dhabi,Current,Bronze,36765.0,8206,1,8,3,0.81
+UAE-05403,63,Bangladeshi,Dubai,Savings,Bronze,52422.0,8176,1,21,2,0.81
+UAE-09445,22,Egyptian,Dubai,Savings,Platinum,492938.0,99840,1,84,2,0.81
+UAE-03571,59,Indian,Ajman,Salary,Bronze,8579.0,3315,1,21,2,0.81
+UAE-07859,46,Emirati,Dubai,Premium,Silver,100929.0,17893,1,23,3,0.81
+UAE-03391,53,American,Other UAE,Business,Silver,134184.0,17682,1,11,0,0.81
+UAE-08930,60,Indian,Abu Dhabi,Savings,Bronze,16817.0,2526,3,6,0,0.81
+UAE-07172,51,Indian,Dubai,Savings,Bronze,33865.0,17785,1,27,2,0.81
+UAE-08944,63,Egyptian,Abu Dhabi,Premium,Silver,36974.0,25358,1,116,2,0.81
+UAE-02430,29,Emirati,Abu Dhabi,Savings,Bronze,26770.0,5432,1,96,2,0.81
+UAE-04226,42,Emirati,Sharjah,Savings,Bronze,41765.0,8216,1,17,0,0.805
+UAE-09078,41,Indian,Sharjah,Premium,Bronze,13882.0,2513,3,83,2,0.805
+UAE-01210,38,Pakistani,Ajman,Premium,Bronze,60277.0,7569,1,9,0,0.805
+UAE-00083,46,Emirati,Abu Dhabi,Salary,Bronze,55864.0,8320,1,90,2,0.805
+UAE-08788,34,Egyptian,Sharjah,Current,Platinum,479263.0,60161,2,109,2,0.805
+UAE-05913,56,Indian,Ajman,Savings,Bronze,84096.0,11586,1,9,1,0.805
+UAE-01441,56,Indian,Dubai,Savings,Bronze,16454.0,3015,1,31,3,0.805
+UAE-07473,47,Filipino,Dubai,Current,Bronze,82867.0,11713,1,1,1,0.805
+UAE-01893,37,Sri Lankan,Ajman,Premium,Bronze,18856.0,4579,3,6,0,0.805
+UAE-04771,35,Indian,Ajman,Current,Bronze,9217.0,4814,1,24,2,0.805
+UAE-04559,64,Emirati,Sharjah,Salary,Silver,4354.0,4985,4,45,2,0.805
+UAE-02375,23,Indian,Abu Dhabi,Current,Silver,3328.0,5157,4,21,3,0.805
+UAE-01987,27,Sri Lankan,Ajman,Savings,Silver,130235.0,24984,1,14,3,0.805
+UAE-00237,52,Indian,Dubai,Current,Bronze,12927.0,3049,1,57,3,0.8
+UAE-00238,51,Indian,Abu Dhabi,Salary,Bronze,22608.0,7647,2,103,3,0.8
+UAE-09752,62,Emirati,Ajman,Savings,Silver,138357.0,18431,1,4,0,0.8
+UAE-01115,40,Egyptian,Sharjah,Salary,Silver,48618.0,8371,4,10,0,0.8
+UAE-02783,44,Indian,Dubai,Salary,Bronze,31966.0,12441,1,11,0,0.8
+UAE-06703,41,Pakistani,Dubai,Savings,Bronze,43218.0,8295,2,7,0,0.8
+UAE-09124,31,Pakistani,Abu Dhabi,Current,Gold,263109.0,40468,1,6,0,0.8
+UAE-03008,36,Emirati,Abu Dhabi,Savings,Bronze,33680.0,8167,1,70,2,0.8
+UAE-08864,27,Indian,Abu Dhabi,Current,Gold,104587.0,60113,1,7,1,0.8
+UAE-02946,40,Indian,Abu Dhabi,Salary,Bronze,11020.0,3054,3,9,1,0.795
+UAE-06881,60,Filipino,Abu Dhabi,Savings,Bronze,13455.0,7999,2,8,0,0.795
+UAE-01030,27,Egyptian,Other UAE,Business,Bronze,24831.0,5386,2,11,0,0.795
+UAE-05161,63,Indian,Abu Dhabi,Current,Bronze,31377.0,4847,1,97,3,0.795
+UAE-07558,36,Egyptian,Dubai,Savings,Bronze,53203.0,8472,1,5,0,0.795
+UAE-06262,43,Emirati,Sharjah,Current,Bronze,2177.0,3308,1,5,0,0.795
+UAE-03309,36,Emirati,Dubai,Savings,Gold,221219.0,40360,1,11,1,0.795
+UAE-00742,31,Indian,Dubai,Premium,Bronze,4772.0,5259,1,79,0,0.795
+UAE-01948,27,Indian,Dubai,Savings,Bronze,58184.0,7737,1,57,0,0.795
+UAE-09312,33,Emirati,Other UAE,Premium,Silver,3265.0,5288,4,2,1,0.79
+UAE-05334,63,Indian,Ajman,Current,Silver,47025.0,7902,5,3,1,0.79
+UAE-01570,38,Pakistani,Sharjah,Salary,Silver,181604.0,25286,1,117,1,0.79
+UAE-01547,27,Egyptian,Sharjah,Salary,Bronze,58309.0,8270,1,103,2,0.79
+UAE-03999,37,Pakistani,Sharjah,Business,Bronze,5622.0,2858,1,74,3,0.79
+UAE-01595,25,Other,Ajman,Salary,Bronze,9448.0,5315,1,112,2,0.79
+UAE-00929,26,Indian,Dubai,Salary,Silver,89611.0,11926,4,7,1,0.79
+UAE-02698,36,Emirati,Abu Dhabi,Current,Bronze,10742.0,5342,2,8,0,0.79
+UAE-09789,59,Emirati,Dubai,Business,Silver,101830.0,17774,1,6,1,0.79
+UAE-07686,59,British,Ajman,Current,Bronze,42154.0,7619,1,86,2,0.785
+UAE-00011,32,Indian,Dubai,Savings,Gold,267893.0,40328,1,114,0,0.785
+UAE-09472,25,Indian,Dubai,Savings,Silver,38273.0,40498,1,113,1,0.785
+UAE-05011,29,Indian,Dubai,Current,Silver,99146.0,17602,1,7,0,0.785
+UAE-07662,63,British,Dubai,Salary,Bronze,70783.0,12138,1,107,2,0.785
+UAE-06785,39,Other,Abu Dhabi,Salary,Gold,315401.0,40252,1,6,0,0.785
+UAE-01256,49,Indian,Dubai,Current,Bronze,30416.0,18346,1,36,2,0.785
+UAE-08168,41,Other,Sharjah,Salary,Bronze,2655.0,4624,1,58,0,0.785
+UAE-09648,28,Indian,Sharjah,Premium,Bronze,34886.0,8076,1,8,1,0.785
+UAE-06300,39,Filipino,Abu Dhabi,Savings,Silver,113251.0,25372,1,7,0,0.785
+UAE-00649,50,Pakistani,Dubai,Current,Silver,115235.0,17547,1,117,2,0.78
+UAE-08635,64,Filipino,Dubai,Salary,Bronze,29988.0,8183,1,116,2,0.78
+UAE-05692,50,Indian,Abu Dhabi,Salary,Bronze,24474.0,8187,1,9,1,0.78
+UAE-05576,63,British,Ajman,Savings,Bronze,22745.0,2863,1,42,2,0.78
+UAE-05317,41,Indian,Dubai,Salary,Bronze,20599.0,4651,1,16,3,0.78
+UAE-01737,43,Bangladeshi,Abu Dhabi,Savings,Bronze,37771.0,17828,1,14,2,0.78
+UAE-02759,47,Egyptian,Abu Dhabi,Savings,Bronze,29137.0,11744,1,49,2,0.78
+UAE-01061,22,Indian,Dubai,Business,Bronze,4471.0,5376,1,35,0,0.78
+UAE-02652,45,Emirati,Dubai,Salary,Bronze,48658.0,11717,1,2,1,0.78
+UAE-00588,34,British,Dubai,Current,Bronze,33420.0,8212,1,33,2,0.78
+UAE-04466,51,British,Dubai,Premium,Bronze,2679.0,4726,1,63,0,0.78
+UAE-01404,25,American,Ajman,Salary,Gold,416636.0,60188,1,81,2,0.78
+UAE-05719,27,Egyptian,Dubai,Savings,Bronze,52205.0,8003,1,95,3,0.775
+UAE-04025,25,Emirati,Ajman,Savings,Silver,18766.0,4955,4,7,1,0.775
+UAE-02182,51,Sri Lankan,Dubai,Salary,Bronze,31105.0,7624,2,10,1,0.775
+UAE-01773,42,Indian,Dubai,Premium,Bronze,8335.0,2644,1,105,2,0.775
+UAE-03681,62,Bangladeshi,Other UAE,Salary,Bronze,15483.0,11776,1,9,0,0.775
+UAE-02176,49,Indian,Sharjah,Salary,Bronze,47551.0,7594,1,4,0,0.775
+UAE-00702,49,Indian,Dubai,Current,Gold,120524.0,60429,1,40,2,0.775
+UAE-01153,29,Indian,Sharjah,Business,Bronze,29461.0,5223,2,63,2,0.77
+UAE-05146,39,Filipino,Ajman,Savings,Bronze,13899.0,5228,1,9,0,0.77
+UAE-02334,48,Indian,Dubai,Salary,Bronze,34549.0,11886,1,13,1,0.77
+UAE-01428,41,Other,Dubai,Savings,Bronze,8071.0,4944,1,36,2,0.77
+UAE-06033,26,Indian,Sharjah,Savings,Bronze,4762.0,5008,2,9,0,0.77
+UAE-03885,59,Indian,Abu Dhabi,Premium,Bronze,18357.0,2677,1,95,2,0.77
+UAE-07899,52,Filipino,Dubai,Salary,Silver,80447.0,18223,1,6,1,0.77
+UAE-04348,49,Indian,Sharjah,Current,Bronze,24731.0,3220,1,116,3,0.77
+UAE-03698,52,Indian,Dubai,Salary,Silver,164916.0,25401,1,102,2,0.77
+UAE-07078,44,Indian,Dubai,Current,Silver,140678.0,18248,1,85,2,0.765
+UAE-09700,51,Filipino,Dubai,Current,Silver,129985.0,17761,1,9,0,0.765
+UAE-03326,29,Indian,Other UAE,Savings,Silver,80000.0,12493,3,4,0,0.765
+UAE-05640,35,Indian,Abu Dhabi,Current,Bronze,58037.0,12455,1,6,0,0.765
+UAE-07416,23,Indian,Dubai,Savings,Bronze,16646.0,2720,1,6,1,0.765
+UAE-03706,54,Pakistani,Abu Dhabi,Savings,Bronze,42460.0,11846,2,9,1,0.765
+UAE-08676,50,Egyptian,Other UAE,Salary,Bronze,31701.0,5023,1,10,1,0.765
+UAE-04145,49,Emirati,Sharjah,Premium,Bronze,2986.0,4925,1,104,0,0.765
+UAE-06418,26,Other,Dubai,Salary,Silver,52036.0,12324,2,7,0,0.76
+UAE-05434,22,Bangladeshi,Ajman,Premium,Bronze,3147.0,4527,1,103,1,0.76
+UAE-01806,44,Pakistani,Dubai,Current,Bronze,33593.0,4569,2,8,0,0.76
+UAE-03428,52,Sri Lankan,Dubai,Salary,Bronze,11548.0,4940,1,47,3,0.76
+UAE-04513,59,Indian,Dubai,Current,Silver,120420.0,18090,3,83,2,0.76
+UAE-08492,33,Sri Lankan,Abu Dhabi,Savings,Bronze,16720.0,4579,1,3,1,0.76
+UAE-08145,40,Filipino,Abu Dhabi,Business,Silver,112332.0,24961,1,1,0,0.76
+UAE-02457,32,Emirati,Dubai,Current,Bronze,34410.0,4992,1,110,3,0.755
+UAE-06719,30,British,Sharjah,Salary,Bronze,50391.0,8330,1,63,0,0.755
+UAE-07240,26,Indian,Dubai,Current,Bronze,1625.0,2672,1,12,0,0.755
+UAE-06865,63,Pakistani,Sharjah,Salary,Bronze,16284.0,8324,1,116,2,0.755
+UAE-06048,30,Pakistani,Dubai,Premium,Bronze,28608.0,7738,1,17,0,0.755
+UAE-03295,62,Indian,Abu Dhabi,Current,Bronze,4913.0,2627,1,89,0,0.75
+UAE-09881,39,Indian,Dubai,Premium,Bronze,9588.0,11553,2,6,0,0.75
+UAE-08358,27,Filipino,Dubai,Savings,Bronze,12999.0,5444,2,4,1,0.75
+UAE-00322,53,Emirati,Abu Dhabi,Savings,Silver,85143.0,12162,2,50,2,0.75
+UAE-02401,64,Egyptian,Sharjah,Savings,Silver,123620.0,18170,3,6,0,0.75
+UAE-02270,36,Pakistani,Abu Dhabi,Current,Silver,4361.0,5031,4,97,3,0.75
+UAE-04578,32,Filipino,Abu Dhabi,Current,Silver,74423.0,17661,2,2,1,0.75
+UAE-09008,30,Indian,Sharjah,Current,Bronze,67911.0,11564,1,5,0,0.75
+UAE-01704,34,Filipino,Dubai,Savings,Bronze,16178.0,5323,1,90,2,0.75
+UAE-06656,59,Emirati,Dubai,Salary,Bronze,56612.0,18021,1,21,2,0.745
+UAE-06624,43,British,Sharjah,Current,Silver,18977.0,17824,4,8,0,0.745
+UAE-07680,60,British,Dubai,Salary,Bronze,3509.0,5254,1,42,3,0.745
+UAE-02669,56,British,Dubai,Savings,Silver,124749.0,18202,2,44,2,0.745
+UAE-03244,58,Emirati,Dubai,Current,Silver,66398.0,18474,2,3,0,0.745
+UAE-03455,32,Egyptian,Abu Dhabi,Current,Bronze,71108.0,11860,1,43,3,0.74
+UAE-03641,44,Filipino,Dubai,Savings,Bronze,22731.0,7784,1,23,0,0.74
+UAE-08401,60,Pakistani,Other UAE,Salary,Silver,140820.0,18072,1,6,1,0.74
+UAE-02700,42,Other,Dubai,Salary,Silver,134957.0,39762,1,8,0,0.735
+UAE-06090,26,Indian,Other UAE,Salary,Bronze,3861.0,3048,1,105,1,0.735
+UAE-00185,38,British,Dubai,Current,Bronze,9642.0,8112,1,68,3,0.735
+UAE-02774,23,Emirati,Dubai,Premium,Platinum,722874.0,99624,5,7,0,0.735
+UAE-03470,62,Emirati,Sharjah,Savings,Silver,112889.0,24749,3,1,0,0.735
+UAE-03051,56,Pakistani,Abu Dhabi,Current,Silver,94016.0,25138,1,112,0,0.735
+UAE-06089,41,Pakistani,Sharjah,Salary,Silver,29259.0,18420,3,53,2,0.735
+UAE-03488,27,Indian,Ajman,Salary,Bronze,21249.0,2739,1,85,1,0.735
+UAE-07950,23,British,Dubai,Savings,Bronze,6039.0,8029,1,65,3,0.735
+UAE-06676,25,American,Dubai,Salary,Silver,33693.0,18254,2,9,0,0.73
+UAE-05686,64,Emirati,Dubai,Current,Bronze,63607.0,12474,1,1,1,0.73
+UAE-00189,44,Other,Dubai,Salary,Bronze,2923.0,4764,1,80,0,0.73
+UAE-06035,41,Indian,Abu Dhabi,Savings,Bronze,37237.0,7862,1,5,0,0.73
+UAE-01415,58,Emirati,Abu Dhabi,Premium,Silver,70892.0,11982,3,3,0,0.73
+UAE-03437,53,Indian,Sharjah,Savings,Bronze,4596.0,2948,2,93,3,0.73
+UAE-05365,28,Indian,Abu Dhabi,Salary,Gold,242153.0,59976,1,41,2,0.73
+UAE-02569,58,Egyptian,Abu Dhabi,Current,Silver,26298.0,39886,1,14,0,0.73
+UAE-00075,39,Indian,Dubai,Salary,Bronze,4950.0,5333,3,116,2,0.725
+UAE-03224,36,Egyptian,Abu Dhabi,Current,Silver,129220.0,18087,1,62,2,0.725
+UAE-09450,47,Emirati,Sharjah,Premium,Bronze,13051.0,2823,2,11,0,0.725
+UAE-00751,23,Indian,Dubai,Savings,Bronze,35565.0,11993,2,6,0,0.725
+UAE-02048,25,Indian,Dubai,Premium,Gold,46258.0,60215,1,34,0,0.725
+UAE-02359,39,Emirati,Dubai,Business,Bronze,14016.0,3304,1,81,2,0.725
+UAE-00813,24,Filipino,Dubai,Salary,Bronze,37982.0,5378,2,11,1,0.72
+UAE-07231,34,Emirati,Abu Dhabi,Salary,Bronze,57408.0,8097,1,8,1,0.72
+UAE-02622,30,Indian,Other UAE,Savings,Bronze,26813.0,11515,1,108,3,0.72
+UAE-01396,60,Pakistani,Abu Dhabi,Salary,Bronze,65592.0,8433,1,53,2,0.72
+UAE-03889,34,Indian,Sharjah,Business,Bronze,91602.0,11613,1,22,2,0.72
+UAE-09794,22,Filipino,Dubai,Salary,Silver,85810.0,25246,1,17,0,0.72
+UAE-00354,28,Indian,Dubai,Savings,Silver,23223.0,7857,3,79,3,0.72
+UAE-00591,49,Indian,Dubai,Salary,Silver,11739.0,17921,3,3,1,0.715
+UAE-03381,25,Bangladeshi,Dubai,Savings,Silver,132477.0,25241,1,66,2,0.715
+UAE-00427,37,Indian,Dubai,Salary,Bronze,92886.0,12032,1,54,2,0.71
+UAE-04244,53,Egyptian,Dubai,Savings,Silver,90310.0,18014,1,6,0,0.71
+UAE-00935,56,Sri Lankan,Other UAE,Premium,Silver,103749.0,18241,1,77,1,0.71
+UAE-00357,22,Indian,Dubai,Current,Silver,69568.0,11747,3,32,3,0.71
+UAE-05610,60,Other,Other UAE,Salary,Bronze,3059.0,5448,1,85,0,0.705
+UAE-07364,60,Indian,Abu Dhabi,Salary,Bronze,16482.0,3425,2,5,1,0.705
+UAE-04150,41,Emirati,Abu Dhabi,Current,Bronze,53770.0,7656,1,6,0,0.705
+UAE-04127,53,Bangladeshi,Abu Dhabi,Salary,Silver,35579.0,5033,4,11,0,0.705
+UAE-03851,58,Indian,Dubai,Current,Silver,137345.0,18287,1,42,0,0.705
+UAE-09211,22,Indian,Abu Dhabi,Salary,Bronze,17036.0,3031,1,88,0,0.705
+UAE-00874,41,Indian,Dubai,Salary,Bronze,41636.0,7688,1,17,2,0.705

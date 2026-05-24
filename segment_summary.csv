@@ -1,0 +1,5 @@
+segment,total_customers,churned_customers,churn_rate,avg_balance,avg_salary,avg_products
+Bronze,4622,487,0.11,28619.13,7489.63,1.58
+Silver,4515,207,0.05,62567.61,14632.06,2.84
+Gold,741,33,0.04,193176.32,44229.65,2.77
+Platinum,122,10,0.08,456403.23,84913.7,2.95
